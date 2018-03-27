@@ -1,4 +1,4 @@
-##PSVita Reverse Engineering Tools
+## PSVita Reverse Engineering Tools
 
 by @dots-tb and @CelesteBlue-dev (and other devs if they add their tools there)
 
