@@ -1,1 +1,0 @@
-Explanations for each tool.
