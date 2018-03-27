@@ -84,3 +84,6 @@ A PSVita kernel plugin that allows more IO operations in userland. Fast, simpler
 Version 0.2 is much more inefficient, but supports decryption of files within devices that may open such as PFS devices. (WARNING THIS PLUGIN MAY BYPASS SAFE-MODE)
 
 --------------------------------------------------------------------------------
+
+## Further thanks
+zecoxao, xerpi, Team_molecule, mr.gas, MajorTom, TheFloW, Rinnegatamante, cpasjuste, Freakler, sys(yasen), Nkekev, SilicaAndPina, motoharu, mathieulh
